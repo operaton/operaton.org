@@ -175,7 +175,7 @@
 
 - name: Swisscom Ltd
   logo: /assets/img/service-providers/swisscomLogo.png
-  services: [0, 1, 2, 3, 4]
+  services: [0, 1, 2, 3]
   location:
     country: Switzerland
     city: Bern
