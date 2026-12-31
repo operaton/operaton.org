@@ -4,7 +4,7 @@
   location:
     country: Germany
     city: Dortmund
-    area-of-operation: EU
+    area-of-operation: EU, US
   description: >-
     Orchestrate complex work across systems, people and AI on an open technology foundation that fits into your 
     software architecture and stays under your control. From process execution and engineering tooling to integration,
